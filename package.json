@@ -1,0 +1,41 @@
+{
+  "name": "adam-mesh",
+  "version": "0.1.0",
+  "description": "Aggregated Data & Asset Mediator — geo-aware intelligence calendar with ML enrichment and P2P distribution",
+  "type": "module",
+  "private": false,
+  "license": "Apache-2.0",
+  "author": "bad-antics",
+  "homepage": "https://github.com/bad-antics/adam-mesh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bad-antics/adam-mesh.git"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "scripts": {
+    "crawl": "bun run crawler/index.ts",
+    "transform": "bun run crawler/transform.ts",
+    "web": "bun run --hot web/server.ts",
+    "test": "bun test",
+    "lint": "bun x tsc --noEmit"
+  },
+  "dependencies": {
+    "@libp2p/identify": "^3.0.0",
+    "@libp2p/peer-id-factory": "^4.0.0",
+    "@libp2p/tcp": "^10.0.0",
+    "@libp2p/webrtc": "^5.0.0",
+    "@libp2p/webtransport": "^5.0.0",
+    "@noble/ciphers": "^1.0.0",
+    "@noble/curves": "^1.6.0",
+    "fast-xml-parser": "^4.5.0",
+    "libp2p": "^2.0.0",
+    "maplibre-gl": "^4.7.0",
+    "saxon-js": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<adam xmlns="https://adam-mesh.dev/proto/v1" version="1.0">
+  <meta>
+    <generator>adam-mesh-crawler/0.1</generator>
+    <generated>2026-04-25T06:30:00Z</generated>
+    <source-feed>https://example-fleet.com/ops.ical</source-feed>
+    <adapter>icalendar</adapter>
+  </meta>
+
+  <event id="cid:bafybeic5b3kmyeznn5vinwigtxx7nupbbhd5jkrtnu7gzv2t4xjhr6lcde"
+         severity="medium">
+    <when start="2026-04-26T04:00:00Z" end="2026-04-26T08:00:00Z"/>
+    <where lat="33.7490" lon="-84.3880" geohash="dnh0p" label="ATL distribution hub"/>
+    <topic>logistics</topic>
+    <topic>route-disruption</topic>
+    <title>Planned I-285 closure — re-route fleet 7 northbound</title>
+    <body type="text/markdown">
+DOT closure window 04:00–08:00 local. Auto-routing engaged for 11 vehicles.
+    </body>
+    <source uri="https://example-fleet.com/ops/2026-04-26-i285"
+            license="proprietary"/>
+    <enrichment from="ml:classify@v0.3" confidence="0.97">route-disruption</enrichment>
+  </event>
+</adam>

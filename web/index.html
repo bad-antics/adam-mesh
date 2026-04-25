@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADAM Mesh — situational awareness</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>ADAM <span>Mesh</span></h1>
+    <div class="connection" id="conn">
+      <span class="dot"></span>
+      <span class="text">peer: offline</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="panel calendar">
+      <header><h2>Calendar</h2><span id="cal-count">0 events</span></header>
+      <div id="calendar"></div>
+    </section>
+
+    <section class="panel map">
+      <header><h2>Map</h2><span id="map-info">drag to pan · scroll to zoom</span></header>
+      <div id="map"></div>
+    </section>
+
+    <section class="panel feed">
+      <header>
+        <h2>Feed</h2>
+        <select id="feed-select" aria-label="select feed file"></select>
+      </header>
+      <div id="feed-list" class="feed-list">
+        <p class="empty">No feeds yet. Run <code>make crawl URL=&lt;rss-url&gt;</code> to ingest one.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="statusbar">
+    <span>ADAM Protocol v1</span>
+    <span id="status">idle</span>
+  </footer>
+
+  <script type="module" src="/app.ts"></script>
+</body>
+</html>

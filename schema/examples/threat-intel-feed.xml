@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<adam xmlns="https://adam-mesh.dev/proto/v1" version="1.0">
+  <meta>
+    <generator>adam-mesh-crawler/0.1</generator>
+    <generated>2026-04-25T12:00:00Z</generated>
+    <source-feed>https://example-isac.org/feeds/threat-intel.rss</source-feed>
+    <adapter>rss</adapter>
+  </meta>
+
+  <event id="cid:bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi"
+         severity="high">
+    <when start="2026-04-25T08:14:00Z"/>
+    <where lat="40.7128" lon="-74.0060" geohash="dr5regw" label="NYC metro"/>
+    <topic>threat-intel</topic>
+    <topic>ransomware</topic>
+    <topic>healthcare</topic>
+    <title>Conti variant observed targeting NA-East healthcare cluster</title>
+    <body type="text/markdown">
+Three TLP:AMBER reports converge on a Conti-derived loader with new C2
+infrastructure. IOCs are bundled as an asset on this event.
+    </body>
+    <source uri="https://example-isac.org/post/2026-04-conti-na-east"
+            license="TLP:AMBER"
+            author="example-isac analyst-12"/>
+    <enrichment from="ml:classify@v0.3" confidence="0.91">ransomware</enrichment>
+    <enrichment from="ml:summarize@v0.2" confidence="0.84">
+      Conti loader reuse, new infra, NA-East healthcare focus.
+    </enrichment>
+    <asset cid="bafybeibbcbacba" mime="application/json" size="4823" name="iocs.json"/>
+  </event>
+
+  <event id="cid:bafybeihq2lpf3ygzmttkbo5qwxabxxrlbvqlx6bpapmzgq3pqz4iz4r4ay"
+         severity="medium">
+    <when start="2026-04-25T11:02:00Z"/>
+    <where lat="51.5074" lon="-0.1278" geohash="gcpvj0" label="London"/>
+    <topic>threat-intel</topic>
+    <topic>phishing</topic>
+    <title>Credential-harvest kit reusing logistics-firm branding</title>
+    <body type="text/markdown">
+Phishing kit cloned from previously-burned operator. Low novelty, high volume.
+    </body>
+    <source uri="https://example-isac.org/post/2026-04-phish-logistics"
+            license="TLP:GREEN"/>
+    <enrichment from="ml:classify@v0.3" confidence="0.88">phishing</enrichment>
+  </event>
+</adam>
