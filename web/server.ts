@@ -7,7 +7,7 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import { join, resolve, extname } from "node:path";
 import { renderHtml } from "../crawler/transform.ts";
 
-const PORT = parseInt(process.env.PORT ?? process.argv.find((a, i, arr) => arr[i - 1] === "--port") ?? "5173", 10);
+const PORT = parseInt(process.env.PORT ?? process.argv.find((_a, i, arr) => arr[i - 1] === "--port") ?? "5173", 10);
 const ROOT = resolve(import.meta.dir);
 const OUT = resolve(import.meta.dir, "..", "out");
 

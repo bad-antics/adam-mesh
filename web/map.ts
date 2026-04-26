@@ -4,6 +4,7 @@
  * the post layer adds a subtle scanline / vignette / chromatic-aberration
  * tint so the dashboard reads as bespoke rather than off-the-shelf.
  */
+// @ts-expect-error - URL import resolved by the browser, not by tsc
 import maplibregl from "https://esm.sh/maplibre-gl@4.7.0";
 
 interface MapEvent {
